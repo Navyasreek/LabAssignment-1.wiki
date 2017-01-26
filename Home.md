@@ -8,3 +8,4 @@ First lab assignment included 4 tasks.
 Explanation of Class Diagram.
 
 The class diagram for chat application has 6 classes. they are User, Account, Contacts List, Group Chats, Messages, Individual Chats. A user can create an account and add friends. To add a friend either mobile number or email ID is required. User can also create a group with the contacts/friends as its members. This application allows the user to send image, video and location to the friends. The class diagram has been attached in this wiki page.
+![](https://github.com/Navyasreek/LabAssignment-1/blob/master/Class%20Diagram.JPG)
